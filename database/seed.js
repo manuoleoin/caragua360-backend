@@ -8,7 +8,7 @@ if (url) {
   if (ssl === "true" || ssl === "1") url.searchParams.set("sslmode", "require");
 }
 const prisma = new PrismaClient({ datasourceUrl: url?.toString() });
-const IMG = (name) => `/images/${name}.jpg`;
+const IMG = (name, ext = "jpg") => `/images/${name}.${ext}`;
 const beaches = [
   {
     slug: "martin-de-sa",
@@ -566,7 +566,7 @@ const events = [
   {
     slug: "carnagua-folia-2026",
     name: "Caragu\xE1 Folia",
-    photo: "carnaval",
+    photo: "evento-folia",
     start: "2026-02-13",
     end: "2026-02-17",
     time: "Programa\xE7\xE3o a partir das 18h",
