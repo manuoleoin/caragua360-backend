@@ -722,7 +722,7 @@ const sustainability = [
     title: "Manguezais e restinga: ber\xE7\xE1rios da vida marinha",
     category: "PROJETO",
     summary: "Caraguatatuba tem manguezais e restingas que protegem a costa e abrigam esp\xE9cies.",
-    image: "preservacao-floresta",
+    image: "card-mata",
     content: "Manguezais e restingas funcionam como ber\xE7\xE1rios para peixes, crust\xE1ceos e aves, al\xE9m de proteger a orla contra a eros\xE3o. N\xE3o remova plantas, n\xE3o aterre \xE1reas \xFAmidas e apoie projetos locais de recupera\xE7\xE3o. A qualidade da \xE1gua tamb\xE9m depende desses ambientes: acompanhe a balneabilidade oficial da CETESB antes de entrar no mar."
   }
 ];
