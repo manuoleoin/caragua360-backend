@@ -121,22 +121,7 @@ const beaches = [
     lat: -23.57483,
     lng: -45.28361,
     description: "\xDAltima praia do munic\xEDpio antes da divisa com Ubatuba, a cerca de 18\u201321 km do Centro. A areia \xE9 fina e clara, o mar \xE9 calmo e a orla concentra resorts e hot\xE9is, al\xE9m de uma vila de pescadores com ranchos de canoas. Do lado norte do Rio Tabatinga h\xE1 intenso tr\xE1fego de lanchas, jet-skis e caiaques, e \xE9 dali que saem muitos passeios para a Ilha do Tamandu\xE1. O lado sul \xE9 ocupado por condom\xEDnio fechado, acess\xEDvel pela faixa de areia."
-  },
-  {
-    slug: "capricornio",
-    name: "Praia do Capricórnio",
-    neighborhood: "Capricórnio",
-    photo: "praia-capricornio",
-    sea: "Agitado",
-    structure: "Pouca estrutura diretamente na praia, sem quiosques, bares ou restaurantes fixos. O bairro conta com hotéis, pousadas, restaurantes, mercados e outros estabelecimentos comerciais. Na região da Lagoa Azul, há uma área natural sem estrutura comercial.",
-    access: "Pela Rodovia Rio-Santos (SP-55), a aproximadamente 7 km do Centro de Caraguatatuba, sentido Ubatuba. O acesso também pode ser feito por ônibus urbano e por vias locais, algumas não pavimentadas.",
-    profile: "Praticantes de pesca de arremesso, surfistas, visitantes que buscam tranquilidade e contato com a natureza; famílias que frequentam a Lagoa Azul.",
-    capacity: "Moderada, com maior movimento na região da Lagoa Azul durante a temporada e feriados.",
-    lat: -23.621886,
-    lng: -45.357189,
-    description: "Localizada a aproximadamente 7 km do Centro de Caraguatatuba, a Praia do Capricórnio possui cerca de 4 km de extensão, areia grossa e mar aberto com ondas fortes. É uma praia de tombo, bastante procurada por praticantes de pesca com linha e surfistas. Seu principal destaque é a Lagoa Azul, localizada na parte sul da praia, na foz do Rio Jetuba. Formada por água doce e separada do mar por bancos de areia branca, oferece um cenário natural de águas mais tranquilas, cercado por vegetação nativa."
   }
-
 ];
 const points = [
   {
@@ -351,16 +336,6 @@ const activities = [
     priceInfo: "PESM: ingresso de R$ 19 para brasileiros",
     description: "Trilhas monitoradas na Mata Atl\xE2ntica, como Jequitib\xE1 (at\xE9 1 km, f\xE1cil), Po\xE7\xE3o (3\u20134 km, moderada, Cachoeira da Pedra Redonda) e Esmeralda (4\u20135 km, dif\xEDcil, cachoeira de cerca de 10 m). A Trilha do Morro Santo Ant\xF4nio sobe cerca de 2 km at\xE9 o mirante a 325 m. A visita\xE7\xE3o ao PESM exige agendamento pr\xE9vio e monitoria em v\xE1rias trilhas."
   },
-  {
-    slug: "canoa-havaiana",
-    name: "Canoa Havaiana",
-    photo: "ativ-canoa",
-    location: "Av. Dr. Arthur da Costa Filho, 8000 – Sumaré (região do Camaroeiro), Caraguatatuba – SP.",
-    contact: "(12) 99771-4419 \u2014 Instagram @caragua.vaa.club",
-    schedule: "Segunda a sábado, das 6h as 11h",
-    priceInfo: null,
-    description: "Aulas para iniciantes e experientes, treinos em grupo (como canoas OC1 e OC4) e passeios marítimos (incluindo rotas para praias e pontos da costa)."
-  },
 
 ];
 const restaurants = [
@@ -373,7 +348,7 @@ const restaurants = [
     contact: "(12) 2132-7026",
     cuisine: "Steakhouse e hamburgueria",
     openingHours: { "Segunda a sexta": "18h \xE0s 00h", "S\xE1bado e domingo": "12h \xE0s 00h" },
-    priceRange: "$$",
+    priceRange: "R$50, 00 a R$150,00 por pessoa",
     description: "Steakhouse no Centro de Caraguatatuba, com carnes grelhadas, hamb\xFArgueres e por\xE7\xF5es. Funciona \xE0 noite durante a semana e desde o meio-dia nos fins de semana."
   },
   {
@@ -384,8 +359,8 @@ const restaurants = [
     address: "Av. Maria de Lourdes da Silva Kfouri, 897, Massagua\xE7u",
     contact: "(12) 3884-5489",
     cuisine: "Frutos do mar e cozinha brasileira",
-    openingHours: null,
-    priceRange: "$$",
+    openingHours: {"Todos os dias": "11h às 23h"},
+    priceRange: "R$ 130 a R$ 250 por pessoa",
     description: "Restaurante em Massagua\xE7u com pratos de frutos do mar e cozinha brasileira, em ambiente amplo pr\xF3ximo \xE0 praia. O atendimento se encerra por volta das 23h; confirme os dias de funcionamento antes da visita."
   },
   {
@@ -396,8 +371,8 @@ const restaurants = [
     address: "Av. Dr. Arthur da Costa Filho, 399, Centro",
     contact: null,
     cuisine: "Cozinha brasileira e pratos do dia",
-    openingHours: null,
-    priceRange: "$$",
+    openingHours: {"Todos os dias": "11h às 23h"},
+    priceRange: "R$ 60 a R$ 140 (buffet por quilo)",
     description: "Restaurante no Centro, na avenida da orla, com pratos da cozinha brasileira e op\xE7\xF5es para almo\xE7o. Consulte hor\xE1rios e reservas diretamente com o estabelecimento."
   },
   {
@@ -409,7 +384,7 @@ const restaurants = [
     contact: "(12) 3887-1500 / (12) 99637-8749",
     cuisine: "Frutos do mar",
     openingHours: { "Ter\xE7a a s\xE1bado": "11h30 \xE0s 23h", Domingo: "11h30 \xE0s 17h30" },
-    priceRange: "$$$",
+    priceRange: "R$ 130 a R$ 260 por pessoa",
     description: "Casa especializada em frutos do mar no Pontal de Santa Marina, com ostras, mexilh\xF5es e pratos \xE0 base de pescados. Abre de ter\xE7a a domingo; fecha \xE0s segundas-feiras."
   },
   {
@@ -420,8 +395,8 @@ const restaurants = [
     address: "Rua Pedro Leandro, 65, Massagua\xE7u",
     contact: "(12) 3600-9050 / WhatsApp (12) 99617-7376",
     cuisine: "Hamburgueria artesanal",
-    openingHours: null,
-    priceRange: "$",
+    openingHours: {"Segunda a quinta": "11h30 às 23h", "Sexta a domingo": "11h30 às 23h30"},
+    priceRange: "R$ 40 a R$ 80 por pessoa",
     description: "Hamburgueria artesanal em Massagua\xE7u, com hamb\xFArgueres montados na hora, batatas e op\xE7\xF5es para viagem. Atende por telefone e WhatsApp; consulte o hor\xE1rio de funcionamento do dia."
   },
   {
@@ -433,7 +408,7 @@ const restaurants = [
     contact: "(12) 99629-3344",
     cuisine: "Restaurante de frutos do mar",
     openingHours: { "Quinta a terça": "11h00 as 23h00", "Quarta": "Fechado" },
-    priceRange: "$$",
+    priceRange: "R$ 54 a R$ 140 por pessoa",
     description: "O Restaurante Marujo se destaca por valorizar os sabores da culinária caiçara, oferecendo peixes, frutos do mar, carnes, pizzas e por\xE7\xF5es. Possui ambiente aconchegante e familiar, com atendimento acolhedor e pratos bem servidos."
   },
   {
@@ -445,7 +420,7 @@ const restaurants = [
     contact: "(12)99644-2641",
     cuisine: "Restaurante Italiano",
     openingHours: { "Ter\xE7a a sabado": "12h00-16h00 e 18h00-22h00", "Domingo": "12h00-16h00", "Segunda": "fechado" },
-    priceRange: null,
+    priceRange: "R$ 80 a R$ 200 por pessoa",
     description: "O Restaurante se destaca pela preparação de massas frescas e artesanais, isotos e pratos elaborados com ingredientes selecionados. O restaurante também participa de festivais gastronômicos da cidade, contribuindo para valorizar a diversidade culinária de Caraguatatuba."
   },
   {
@@ -456,8 +431,8 @@ const restaurants = [
     address: "Av. Frei Pac\xEDfico Wagner, 498, Centro",
     contact: "(12) 2132-2772",
     cuisine: "Culin\xE1ria cai\xE7ara e frutos do mar",
-    openingHours: null,
-    priceRange: "$$",
+    openingHours: {"Terça a quinta": "11h30 às 22h", "Sexta a sábado": "11h30 às 23h30", "Domingo": "14h30 às 22h30", "Segunda": "fechado"},
+    priceRange: "R$ 80 a R$ 200 por pessoa",
     description: "Restaurante de culin\xE1ria cai\xE7ara no Centro, com peixes, frutos do mar e receitas tradicionais da costa norte paulista. Consulte hor\xE1rios pelo telefone."
   }
 ];
@@ -527,17 +502,6 @@ const accommodations = [
     contactPhone: "(12) 3884-6010",
     description: "Situado a aproximadamente 250 metros da praia, é uma opção de hospedagem para famílias e casais que buscam tranquilidade, descanso e momentos de lazer.",
     amenities: ["Wi-Fi", "piscinas adulto e infantil", "hidromassagem aquecida", "spa", "sauna", "academia e restaurante"]
-  },
-  {
-    slug: "hotel-villa-del-mare",
-    name: "Pousada Villa Del Mare",
-    photo: "hosp-7",
-    category: "Pousada",
-    neighborhood: "Martin de Sa",
-    address: "R. Ingá, 190 - Martim de Sá, Caraguatatuba - SP, 11662-610",
-    contactPhone: "(12) 3883-4650",
-    description: "Localizada a aproximadamente 150 metros da praia, possui ambiente familiar e acolhedor e permite acesso fácil à praia, restaurantes, quiosques e comércios da região.",
-    amenities: ["Wi-Fi, piscina para adultos e crianças, estacionamento, bar e frigobar nos quartos."]
   },
   {
     slug: "ilha-morena",
@@ -682,6 +646,66 @@ const events = [
     address: null,
     entry: "Gratuito",
     description: "Virada do ano com shows e queima de fogos sem estampido em diferentes regi\xF5es da cidade. A programa\xE7\xE3o oficial \xE9 divulgada pela Prefeitura em dezembro."
+  },
+  {
+    slug: "festa-das-nacoes-caraguatatuba-2026",
+    name: "4ª Festa das Nações de Caraguatatuba",
+    photo: "evento-nacoes",
+    start: "2026-11-27",
+    end: "2026-11-29",
+    time: "Sexta-feira a partir das 18h; sábado e domingo das 12h às 23h",
+    place: "Praça da Cultura (Centro, Caraguatatuba)",
+    address: "Av. Dr. Arthur Costa Filho, s/n – Centro, Caraguatatuba – SP",
+    entry: "Gratuito",
+    description: "Festival cultural e gastronômico que celebra a diversidade de povos e culturas que contribuíram para a formação de Caraguatatuba. O evento reúne barracas com pratos típicos de diversas nacionalidades, apresentações de danças folclóricas, shows musicais ao vivo, feirinha de artesanato e área de convivência. Ideal para passear, experimentar diferentes culinárias e aproveitar espetáculos culturais em um ambiente familiar. O visitante paga apenas pelo que consumir nas barracas de alimentação e artesanato. Classificação livre."
+  },
+  {
+    slug: "consciencia-negra-caraguatatuba-2026",
+    name: "Consciência Negra em Caraguatatuba",
+    photo: "evento-consciencia",
+    start: "2026-11-20",
+    end: "2026-11-22",
+    time: "Das 10h às 22h, conforme a atividade; oficinas pela manhã e à tarde e apresentações culturais à noite",
+    place: "Praça da Cultura e polos culturais da Fundacc (Centro, Caraguatatuba)",
+    address: null,
+    entry: "Gratuito",
+    description: "Programação cultural e educativa promovida pela Prefeitura e pela Fundacc em celebração ao Dia da Consciência Negra, valorizando a história, a arte, a resistência e o empreendedorismo afro-brasileiro. Conta com Feira Afro-Empreendedora, gastronomia típica, artesanato, moda afro, rodas de capoeira, maracatu, samba de roda, hip-hop, batalhas de rima, shows musicais, oficinas culturais, exposições temáticas e rodas de conversa sobre identidade e cultura negra. As atividades também acontecem em polos culturais, como o Teatro Mario Covas e o Museu de Arte e Cultura de Caraguatatuba (MACC). Entrada gratuita, com consumo pago na feira. Classificação livre."
+  },
+  {
+    slug: "la-vuelta-desafio-brasil-2027",
+    name: "La Vuelta Desafío Brasil 2027",
+    photo: "evento-lavolta",
+    start: "2027-04-24",
+    end: "2027-04-25",
+    time: "Provas pela manhã; horários de largada de 2027 ainda não divulgados",
+    place: "Estradas de Caraguatatuba",
+    address: null,
+    entry: "Inscrição paga para ciclistas; valores ainda não divulgados",
+    description: "Desafio de ciclismo de estrada para amadores, inspirado na Volta da Espanha. No sábado, acontece o contrarrelógio por equipes de 30 km; no domingo, os participantes disputam provas individuais de 68 km ou 120 km. Em 2026, o percurso passou pela Serra Nova da Rodovia dos Tamoios e pelos Contornos Norte e Sul, com interdições das 3h às 12h. O percurso e a arena de 2027 ainda serão divulgados."
+  },
+  {
+    slug: "festival-do-camarao-caraguatatuba-2027",
+    name: "28º Festival do Camarão",
+    photo: "evento-camarao",
+    start: "2027-07-16",
+    end: "2027-07-26",
+    time: "12h às 23h59, conforme a programação de 2026; horários de 2027 a confirmar",
+    place: "Praça da Cultura (Centro, Caraguatatuba)",
+    address: "Av. Dr. Arthur da Costa Filho, Centro, Caraguatatuba – SP",
+    entry: "Gratuito",
+    description: "Tradicional festa da cultura caiçara que valoriza a gastronomia e os costumes locais. Reúne estandes com pratos à base de camarão preparados por pescadores da Praia do Camaroeiro, além de shows musicais e apresentações de fandango. Em 2026, o festival recebeu cerca de 45 mil pessoas. A edição de 2027 está prevista para julho, mas as datas ainda não foram anunciadas."
+  },
+  {
+    slug: "caraguatatuba-aloha-cup-aloha-spirit-2027",
+    name: "Caraguatatuba Aloha Cup (Aloha Spirit Festival)",
+    photo: "evento-aloha",
+    start: "2027-09-23",
+    end: "2027-09-26",
+    time: "Provas desde cedo; programação e horários de 2027 ainda não divulgados",
+    place: "Praia do Centro, Caraguatatuba",
+    address: "Av. Dr. Arthur da Costa Filho, 25 – Centro, Caraguatatuba – SP",
+    entry: "Acesso livre ao público na praia; inscrição paga para atletas",
+    description: "Festival internacional de esportes aquáticos que reúne modalidades como canoa havaiana (va'a), stand up paddle, paddleboard e natação no mar. Em edições anteriores, também contou com corrida de rua, feira e praça de alimentação. O público pode acompanhar as competições gratuitamente na praia, enquanto os atletas participam mediante inscrição. O local e a programação de 2027 ainda devem ser confirmados."
   }
 ];
 const sustainability = [
