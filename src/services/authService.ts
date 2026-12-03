@@ -73,7 +73,7 @@ async function createSession(user: any, req: any) {
 function setSessionCookie(res: any, token: any) {
   res.cookie(env.sessionCookieName, token, {
     httpOnly: true,
-    // O Preview pÃºblico Ã© HTTPS e fica em iframe de outro domÃ­nio.
+    // O Preview público é HTTPS e fica em iframe de outro domínio.
     secure: env.isProduction,
     sameSite: env.isProduction ? "none" : "lax",
     path: "/",
@@ -104,7 +104,7 @@ async function register(input: any, req: any) {
       username: await uniqueUsername(input.fullName),
       email,
       passwordHash: await hashPassword(input.password),
-      // O cadastro pÃºblico nunca cria administradores.
+      // O cadastro público nunca cria administradores.
       role: input.role === "RESIDENT" ? "RESIDENT" : "TOURIST",
       city: input.city?.trim() || null,
       neighborhood: input.neighborhood?.trim() || null,

@@ -590,7 +590,7 @@ const events = [
   {
     slug: "arraia-de-caraguatatuba-2026",
     name: "1\xBA Arrai\xE1 de Caraguatatuba",
-    photo: "evento-arraial.jpg",
+    photo: "evento-arraial",
     start: "2026-07-03",
     end: "2026-07-05",
     time: "A partir das 18h",

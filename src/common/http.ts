@@ -73,7 +73,7 @@ export class SessionGuard implements CanActivate {
       throw new AppError(
         401,
         "UNAUTHENTICATED",
-        "FaÃ§a login para acessar este conteÃºdo.",
+        "Faça login para acessar este conteúdo.",
       );
     if (
       policy?.roles.length &&
@@ -82,7 +82,7 @@ export class SessionGuard implements CanActivate {
       throw new AppError(
         403,
         "FORBIDDEN",
-        "VocÃª nÃ£o tem permissÃ£o para esta aÃ§Ã£o.",
+        "Você não tem permissão para esta ação.",
       );
     return true;
   }
