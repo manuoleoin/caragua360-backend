@@ -578,7 +578,7 @@ const events = [
   {
     slug: "festa-de-santo-antonio-2026",
     name: "173\xAA Festa de Santo Ant\xF4nio",
-    photo: "evento-feira",
+    photo: "evento-santo",
     start: "2026-05-29",
     end: "2026-06-28",
     time: "Programa\xE7\xE3o a confirmar",
@@ -590,7 +590,7 @@ const events = [
   {
     slug: "arraia-de-caraguatatuba-2026",
     name: "1\xBA Arrai\xE1 de Caraguatatuba",
-    photo: "evento-festival",
+    photo: "evento-arraial.jpg",
     start: "2026-07-03",
     end: "2026-07-05",
     time: "A partir das 18h",
@@ -638,7 +638,7 @@ const events = [
   {
     slug: "reveillon-caraguatatuba-2026",
     name: "R\xE9veillon Caraguatatuba",
-    photo: "evento-trombini",
+    photo: "evento-reveillon",
     start: "2026-12-31",
     end: null,
     time: "Shows a partir das 22h; queima de fogos \xE0 meia-noite",
